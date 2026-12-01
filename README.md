@@ -22,9 +22,9 @@
 
 #### ⭐ Recent Stars
 
+- [EagleoutIce/statistics-r-lecture](https://github.com/EagleoutIce/statistics-r-lecture) - Statistics with R (Lecture Slides, Public Version)
 - [EagleoutIce/fp-and-category-theory](https://github.com/EagleoutIce/fp-and-category-theory) - 
 - [jeremyipark/vision-demos](https://github.com/jeremyipark/vision-demos) - Fun real-world computer vision demos!
-- [sosy-lab/cpachecker](https://github.com/sosy-lab/cpachecker) - CPAchecker, the Configurable Software-Verification Platform (read-only mirror)
 
 #### 👯 Check out some of my followers
 
