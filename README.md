@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm working on
 
-- [MaxAtoms/3D-models](https://github.com/MaxAtoms/3D-models) - A collection of designs that are suited for 3D printing
 - [flowr-analysis/flowr](https://github.com/flowr-analysis/flowr) - Sophisticated static program analysis framework for the R programming language.
+- [MaxAtoms/3D-models](https://github.com/MaxAtoms/3D-models) - A collection of designs that are suited for 3D printing
 - [bar9/yolo-twice](https://github.com/bar9/yolo-twice) - transparent agentic development superpowers
 - [MaxAtoms/Docker](https://github.com/MaxAtoms/Docker) - Collection of Dockerfiles and docker-compose files
 - [CelDaemon/waybar-dunst](https://github.com/CelDaemon/waybar-dunst) - Waybar module for showing dunst&#39;s paused status
